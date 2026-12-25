@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vishakhaagrawal-4a5a462a3"><img src="https://img.shields.io/badge/LinkedIn-Vishakha%20Agrawal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/vishakhaa05"><img src="https://img.shields.io/badge/GitHub-vishakhaa05-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://leetcode.com/u/Vishakha0508/"><img src="https://img.shields.io/badge/LeetCode-Vishakha0508-F59E0B?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
-  <a href="https://www.codechef.com/users/vish_ag_05"><img src="https://img.shields.io/badge/CodeChef-vish__ag__05-5B21B6?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+  <a href="https://www.linkedin.com/in/vishakhaagrawal-4a5a462a3"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/vishakhaa05"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://leetcode.com/u/Vishakha0508/"><img src="https://img.shields.io/badge/LeetCode-F59E0B?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+  <a href="https://www.codechef.com/users/vish_ag_05"><img src="https://img.shields.io/badge/CodeChef-5B21B6?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
 </p>
 
 <p align="center">
@@ -18,9 +18,7 @@
   <img src="https://img.shields.io/badge/B.Tech%20CSE%20(Cyber%20Security%20Hons.)-CGPA%208.17-8B5CF6?style=flat-square" alt="Education Badge" />
 </p>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## About Me
+## About Me 👋
 
 I am a **Computer Science & Engineering (Cyber Security Hons.)** student and **Full Stack Developer (MERN)** focused on building end-to-end web applications—from responsive **React.js / Next.js** interfaces to authenticated **Node.js / Express.js** APIs and **MongoDB** data models.
 
@@ -41,13 +39,28 @@ const vishakha = {
 };
 ```
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+## My Favorite Tools and Technologies ⚙️
 
-## Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,react,nextjs,tailwind,vite,nodejs,express,mongodb,mysql,git,github,postman,vercel,vscode&perline=7" alt="Tech Stack Icons" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/js-icon.svg" width="50" height="50" alt="JavaScript" /><br>JavaScript</td>
+    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/react-icon.svg" width="50" height="50" alt="React" /><br>React</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nextjs" width="50" height="50" alt="Next.js" /><br>Next.js</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=tailwind" width="50" height="50" alt="Tailwind" /><br>Tailwind</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vite" width="50" height="50" alt="Vite" /><br>Vite</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nodejs" width="50" height="50" alt="Node.js" /><br>Node.js</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=express" width="50" height="50" alt="Express" /><br>Express</td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=mongodb" width="50" height="50" alt="MongoDB" /><br>MongoDB</td>
+    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/mysql-icon.svg" width="50" height="50" alt="MySQL" /><br>MySQL</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=git" width="50" height="50" alt="Git" /><br>Git</td>
+    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/github-icon.svg" width="50" height="50" alt="GitHub" /><br>GitHub</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=postman" width="50" height="50" alt="Postman" /><br>Postman</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vercel" width="50" height="50" alt="Vercel" /><br>Vercel</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vscode" width="50" height="50" alt="VS Code" /><br>VS Code</td>
+  </tr>
+</table>
 
 | Domain | Technologies & Concepts |
 | :--- | :--- |
@@ -58,57 +71,31 @@ const vishakha = {
 | **Developer Tools** | Git, GitHub, Postman, Vercel, VS Code |
 | **CS Fundamentals** | Data Structures & Algorithms, Object-Oriented Programming (OOP), DBMS |
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+## Featured Projects 🚀
 
-## Featured Projects
+### 🛒 E-Commerce Platform
+**Stack:** `React.js` `Node.js` `Express.js` `MongoDB` `JWT`
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛒 E-Commerce Platform</h3>
-      <p>
-        <img src="https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-      </p>
-      <p>A full-stack online store supporting category-based product browsing and a complete add-to-cart to checkout workflow.</p>
-      <ul>
-        <li>JWT authentication with protected backend API routes</li>
-        <li>End-to-end product catalog and inventory management</li>
-        <li>Responsive shopping experience across desktop and mobile</li>
-      </ul>
-      <p>
-        <a href="https://github.com/vishakhaa05/e-commerce_platform"><img src="https://img.shields.io/badge/Source%20Code-181717?style=flat-square&logo=github&logoColor=white" alt="E-Commerce Repo" /></a>
-        <a href="https://e-commerce-platform-cg71.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-8B5CF6?style=flat-square&logo=vercel&logoColor=white" alt="E-Commerce Live Demo" /></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔐 Advanced Authentication System</h3>
-      <p>
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
-        <img src="https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-        <img src="https://img.shields.io/badge/JWT%20%2B%20bcryptjs-7C3AED?style=flat-square" alt="JWT and bcryptjs" />
-      </p>
-      <p>A security-focused MERN authentication service built for reliable signup, verification, and session protection.</p>
-      <ul>
-        <li>Stateless JWT-based login and route authorization</li>
-        <li>Salted password hashing powered by <code>bcryptjs</code></li>
-        <li>Two-step signup with Email OTP verification via Mailtrap</li>
-      </ul>
-      <p>
-        <a href="https://github.com/vishakhaa05/Auth_App"><img src="https://img.shields.io/badge/Source%20Code-181717?style=flat-square&logo=github&logoColor=white" alt="Auth App Repo" /></a>
-        <a href="https://auth-app-z8d2.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-8B5CF6?style=flat-square&logo=vercel&logoColor=white" alt="Auth App Live Demo" /></a>
-      </p>
-    </td>
-  </tr>
-</table>
+A full-stack online store supporting category-based product browsing and a complete add-to-cart to checkout workflow.
+
+- JWT authentication with protected backend API routes
+- End-to-end product catalog and inventory management
+- Responsive shopping experience across desktop and mobile
+
+[Source Code](https://github.com/vishakhaa05/e-commerce_platform) · [Live Demo](https://e-commerce-platform-cg71.vercel.app/)
+
+### 🔐 Advanced Authentication System
+**Stack:** `MongoDB` `Express.js` `React.js` `Node.js` `JWT + bcryptjs`
+
+A security-focused MERN authentication service built for reliable signup, verification, and session protection.
+
+- Stateless JWT-based login and route authorization
+- Salted password hashing powered by `bcryptjs`
+- Two-step signup with Email OTP verification via Mailtrap
+
+[Source Code](https://github.com/vishakhaa05/Auth_App) · [Live Demo](https://auth-app-z8d2.vercel.app/)
 
 ### 🧮 TaxGenie `In Progress`
-
 **Stack:** `React.js`
 
 An interactive tax calculator built with dynamic input forms that recalculate and update results instantaneously as users type.
@@ -116,11 +103,9 @@ An interactive tax calculator built with dynamic input forms that recalculate an
 - Real-time client-side state updates without page reloads
 - Clean, form-driven UI designed for fast user input and readability
 
-> 🔗 [Explore Repository on GitHub](https://github.com/vishakhaa05/TaxGenie)
+[Explore Repository on GitHub](https://github.com/vishakhaa05/TaxGenie)
 
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## Problem Solving & DSA
+## Problem Solving & DSA 🧠
 
 I consistently strengthen my problem-solving skills in **Data Structures and Algorithms** through competitive programming and coding practice:
 
@@ -129,9 +114,7 @@ I consistently strengthen my problem-solving skills in **Data Structures and Alg
 | **LeetCode** | `Vishakha0508` | [leetcode.com/u/Vishakha0508](https://leetcode.com/u/Vishakha0508/) |
 | **CodeChef** | `vish_ag_05` | [codechef.com/users/vish_ag_05](https://www.codechef.com/users/vish_ag_05) |
 
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## Certifications & Milestones
+## Certifications & Milestones 🏆
 
 | Category | Achievement / Credential |
 | :--- | :--- |
@@ -141,29 +124,35 @@ I consistently strengthen my problem-solving skills in **Data Structures and Alg
 | **Database** | **MongoDB Certification** — GeeksforGeeks |
 | **Generative AI** | **Introduction to Generative AI Studio** — Simplilearn |
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+## GitHub Stats 📊
 
-## GitHub Analytics
-
-<p align="center">
+<details>
+  <summary>GitHub Profile Stats 💻</summary>
+  <br/>
   <img src="https://github-readme-stats.vercel.app/api?username=vishakhaa05&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=A78BFA&text_color=FFFFFF&rank_icon=github" height="170" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishakhaa05&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=FFFFFF" height="170" alt="Top Languages" />
-</p>
+</details>
 
-<p align="center">
+<details>
+  <summary>Activity Graph 📈</summary>
+  <br/>
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=vishakhaa05&bg_color=0D1117&color=8B5CF6&line=A78BFA&point=FFFFFF&area=true&hide_border=true" width="96%" alt="Contribution Activity Graph" />
-</p>
+</details>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vishakhaa05/vishakhaa05/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/vishakhaa05/vishakhaa05/output/snake.svg" width="96%" alt="Snake animation over my contribution graph" />
-  </picture>
-</p>
+<details>
+  <summary>Profile Views 👁️</summary>
+  <br/>
+  <img src="https://komarev.com/ghpvc/?username=vishakhaa05&label=PROFILE+VIEWS&style=for-the-badge&color=8B5CF6" alt="Profile views" />
+</details>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+## Contribution Snake 🐍
 
-## Let's Connect
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vishakhaa05/vishakhaa05/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/vishakhaa05/vishakhaa05/output/snake.svg" width="100%" alt="Snake animation over my contribution graph" />
+</picture>
+
+## Let's Connect 🤝
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vishakhaagrawal-4a5a462a3"><img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
