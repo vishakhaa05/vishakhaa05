@@ -1,5 +1,15 @@
 <p align="center"><img src="./assets/name.svg" width="420" alt="Vishakha Agrawal" /></p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=9F7AEA&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+(MERN);React.js+%7C+Next.js+%7C+Node.js+%7C+MongoDB;Building+secure+and+responsive+web+apps" alt="Full Stack Developer (MERN)" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/vishakhaagrawal-4a5a462a3"><img src="https://img.shields.io/badge/LinkedIn-7C5CBF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/Vishakha0508/"><img src="https://img.shields.io/badge/LeetCode-8E6FD0?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+  <a href="https://www.codechef.com/users/vish_ag_05"><img src="https://img.shields.io/badge/CodeChef-9F7AEA?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+</p>
+
 ## 💻 My Skills
 
 <p align="center">
@@ -78,3 +88,19 @@ An interactive tax calculator built with dynamic input forms that recalculate an
 | **Full Stack** | **Full-Stack Development Bootcamp** — Udemy |
 | **Database** | **MongoDB Certification** — GeeksforGeeks |
 | **Generative AI** | **Introduction to Generative AI Studio** — Simplilearn |
+
+## 📊 GitHub Stats
+
+<details>
+  <summary>Show stats</summary>
+  <p align="center">
+    <img src="https://github-readme-stats.vercel.app/api?username=vishakhaa05&hide_border=true&bg_color=00000000&title_color=9F7AEA&text_color=8B8B9E&icon_color=9F7AEA&show_icons=true" height="170" alt="GitHub stats" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishakhaa05&hide_border=true&bg_color=00000000&title_color=9F7AEA&text_color=8B8B9E&icon_color=9F7AEA&layout=compact" height="170" alt="Top languages" />
+  </p>
+</details>
+
+## 🤝 Let’s Connect
+
+I am open to **Full Stack** and **React Developer** roles. Reach me on [LinkedIn](https://www.linkedin.com/in/vishakhaagrawal-4a5a462a3).
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=9F7AEA&height=110&section=footer" width="100%" alt="" />
