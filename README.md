@@ -40,9 +40,9 @@ I am a **Computer Science & Engineering (Cyber Security Hons.)** student and **F
 
 With a foundation in **Cyber Security**, I approach full-stack engineering with special attention to authentication flows, password hashing, protected routes, and clean data validation. I am actively seeking an entry-level **Full Stack** or **React Developer** role where I can ship real-world products and grow with an engineering team.
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20Places/Rocket.png" width="28" height="28" alt="Rocket" /> What I Work On
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="28" height="28" alt="Tools" /> What I Work On
 
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20Places/Sparkles.png" width="18" height="18" alt="Sparkles" /> Full-stack web applications with React.js, Next.js, Node.js, Express.js and MongoDB
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Telescope.png" width="18" height="18" alt="Telescope" /> Full-stack web applications with React.js, Next.js, Node.js, Express.js and MongoDB
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Locked.png" width="18" height="18" alt="Locked" /> Authentication flows: JWT, email OTP, password hashing and protected routes
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Abacus.png" width="18" height="18" alt="Abacus" /> TaxGenie, a React tax calculator (in progress)
 
@@ -56,7 +56,7 @@ With a foundation in **Cyber Security**, I approach full-stack engineering with 
   <img src="https://ghchart.rshah.org/9F7AEA/vishakhaa05" width="100%" alt="Vishakha's GitHub contribution graph" />
 </p>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" width="28" height="28" alt="Trophy" /> GitHub Achievements
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Sports%20Medal.png" width="28" height="28" alt="Medal" /> GitHub Achievements
 
 <p align="center">
   <a href="https://github.com/vishakhaa05?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="96" alt="Pull Shark achievement" title="Pull Shark" /></a>
@@ -68,7 +68,7 @@ With a foundation in **Cyber Security**, I approach full-stack engineering with 
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00000000,25:7C5CBF,50:9F7AEA,75:7C5CBF,100:00000000&height=2" width="90%" alt="" />
 </p>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20Places/Sparkles.png" width="28" height="28" alt="Sparkles" /> Flagship Projects
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Building%20Construction.png" width="28" height="28" alt="Building Construction" /> Flagship Projects
 
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Shopping%20Cart.png" width="24" height="24" alt="Shopping Cart" /> E-Commerce Platform
 **Stack:** `React.js` `Node.js` `Express.js` `MongoDB` `JWT`
@@ -147,7 +147,7 @@ An interactive tax calculator built with dynamic input forms that recalculate an
   <img src="https://streak-stats.demolab.com/?user=vishakhaa05&hide_border=true&background=00000000&ring=9F7AEA&fire=C4B5FD&currStreakLabel=9F7AEA&sideLabels=8B8B9E&currStreakNum=9F7AEA&sideNums=8B8B9E&dates=8B8B9E" height="165" alt="GitHub Streak" />
 </p>
 
-## 🤝 Let’s Connect
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" width="28" height="28" alt="Handshake" /> Let’s Connect
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3200&pause=1000&color=C4B5FD&center=true&vCenter=true&repeat=true&width=620&lines=Open+to+Full+Stack+%26+React+Developer+Roles;Let's+build+something+awesome+together!" alt="Open to Full Stack and React Developer roles" />
