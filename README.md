@@ -53,10 +53,7 @@ With a foundation in **Cyber Security**, I approach full-stack engineering with 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Snake.png" width="28" height="28" alt="Snake" /> Contribution Graph
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vishakhaa05/vishakhaa05/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/vishakhaa05/vishakhaa05/output/snake.svg" width="100%" alt="Animated snake over my contribution graph" />
-  </picture>
+  <img src="https://ghchart.rshah.org/9F7AEA/vishakhaa05" width="100%" alt="Vishakha's GitHub contribution graph" />
 </p>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" width="28" height="28" alt="Trophy" /> GitHub Achievements
@@ -138,8 +135,12 @@ An interactive tax calculator built with dynamic input forms that recalculate an
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="28" height="28" alt="Bar Chart" /> GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vishakhaa05&hide_border=true&bg_color=00000000&title_color=9F7AEA&text_color=8B8B9E&icon_color=9F7AEA&show_icons=true" height="170" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishakhaa05&hide_border=true&bg_color=00000000&title_color=9F7AEA&text_color=8B8B9E&icon_color=9F7AEA&layout=compact" height="170" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vishakhaa05&theme=tokyonight" width="95%" alt="GitHub Profile Summary" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vishakhaa05&theme=tokyonight" height="170" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vishakhaa05&theme=tokyonight" height="170" alt="Top Languages" />
 </p>
 
 <p align="center">
