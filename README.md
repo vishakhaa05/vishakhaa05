@@ -1,6 +1,6 @@
 <!-- Animated Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:9F7AEA,100:C4B5FD&height=210&section=header&text=Vishakha%20Agrawal&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20%26%20Engineering%20(Cyber%20Security%20Hons.)&descSize=16&descAlignY=60&descColor=F3E8FF&animation=fadeIn" width="100%" alt="Vishakha Agrawal" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:9F7AEA,100:C4B5FD&height=210&section=header&text=Vishakha%20Agrawal&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20and%20Engineering%20(Cyber%20Security%20Hons.)&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Vishakha Agrawal" />
 </p>
 
 <!-- Animated Typing Subtitle -->
@@ -144,10 +144,6 @@ An interactive tax calculator built with dynamic input forms that recalculate an
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=vishakhaa05&hide_border=true&background=00000000&ring=9F7AEA&fire=C4B5FD&currStreakLabel=9F7AEA&sideLabels=8B8B9E&currStreakNum=9F7AEA&sideNums=8B8B9E&dates=8B8B9E" height="165" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vishakhaa05&bg_color=00000000&color=9F7AEA&line=9F7AEA&point=C4B5FD&area=true&area_color=7C5CBF&hide_border=true" width="95%" alt="GitHub Activity Graph" />
 </p>
 
 ## 🤝 Let’s Connect
